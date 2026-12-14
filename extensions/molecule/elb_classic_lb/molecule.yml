@@ -1,0 +1,4 @@
+---
+# Migrated from tests/integration/targets/elb_classic_lb
+# Shared ansible-native config + inventory live in extensions/molecule/
+# (../config.yml, ../inventory.yml). Override here only when needed.
